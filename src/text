@@ -1,0 +1,24 @@
++----------------+     +----------------+     +----------------+
+|    Inscricao   |     |      Sala      |     |   Intervalo    |
++----------------+     +----------------+     +----------------+
+| - codInscricao |     | - idSala       |     | - codInicio    |
+| - nome         |     | - numeroSala   |     | - codFim       |
+| - tipoProva    |     | - capacidade   |     | - horarioProva |
++----------------+     | - horarioProva |     +----------------+
+| + getters      |     | - provasPermit|     | + getters      |
+| + setters      |     +----------------+     | + setters      |
++----------------+     | + getters      |     +----------------+
+                       | + setters      |
+                       +----------------+
+
++----------------+
+| Alocador       |
++----------------+
+| - inscricoes   |
+| - salas        |
+| - intervalos   |
++----------------+
+| + lerCSVs()    |
+| + distribuir() |
+| + gerarCSV()   |
++----------------+
